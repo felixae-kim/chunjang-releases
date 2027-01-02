@@ -1,0 +1,52 @@
+/* Hallmark · shape: Long Document · genre: modern-minimal · theme: Terrazzo (deal 3/3, seed prompt-b29a·9c5fb2d2·2026-11-17·r0) · job: try (download) · draw: manual (fast)
+ * hero: Ledge, head left, the character card right · nav: a wordmark and one action · footer: one ruled line · imagery: the character art only · signature: 춘장 looking up from a white card over the hard offset · terrazzo: off-white, system Korean faces (no web fonts: threat model 9)
+ * axes: light/geometric-sans/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P2 H2 E2 S2 R2 V2 · weakest: R, the promises table is the one Range piece; kept plain on purpose, it is the page's real content */
+/* waive 47b: fast mode draft, no library photographs; the character is the only picture */
+@import url("./tokens.css");
+@import url("./base.css");
+
+.nav-end { display: flex; align-items: center; gap: var(--space-md); }
+.nav { display: flex; justify-content: space-between; align-items: center; padding-block: var(--space-md); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.wordmark { font-family: var(--font-display); font-weight: 700; font-size: var(--text-lg); text-decoration: none; }
+
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-lg); background: var(--color-ink); color: var(--color-paper); font-weight: 500; text-decoration: none; border: var(--rule-bar) solid var(--color-ink); transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-accent); border-color: var(--color-accent); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.btn.small { min-height: 40px; padding: 0 var(--space-md); }
+
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--gap-columns); align-items: center; padding-block: var(--space-3xl) var(--section-gap-s); }
+.hero .lead { margin-block: var(--space-md) var(--space-lg); color: var(--color-ink-2); }
+.hero .note { margin-top: var(--space-sm); color: var(--color-muted); font-size: var(--text-sm); }
+.card { background: var(--color-plate); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); margin: 0; }
+.card img { width: 100%; height: auto; }
+.card figcaption { padding: var(--space-sm) var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-muted); font-size: var(--text-sm); }
+
+section { padding-block: var(--section-gap-s); border-top: var(--rule-bar) solid var(--color-ink); }
+section > h2 { margin-bottom: var(--space-xl); }
+.steps { list-style: none; margin: 0; padding: 0; counter-reset: s; }
+.steps li { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: var(--space-md); padding-block: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); counter-increment: s; }
+.steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 700; font-size: var(--text-xl); line-height: 1.2; }
+.steps strong { display: block; font-weight: 500; font-size: var(--text-lg); }
+.steps p { color: var(--color-ink-2); }
+.aside { margin-top: var(--space-lg); color: var(--color-muted); }
+
+.promises { width: 100%; border-collapse: collapse; border-top: var(--rule-bar) solid var(--color-ink); }
+.promises th, .promises td { text-align: left; vertical-align: top; padding: var(--space-md) var(--space-sm) var(--space-md) 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.promises th { width: 30%; font-weight: 500; }
+.promises td { color: var(--color-ink-2); }
+
+code { font-family: var(--font-outlier); font-size: 0.95em; background: var(--color-paper-2); padding: 0.1em 0.35em; overflow-wrap: anywhere; }
+.missing { color: var(--color-accent); }
+a:hover { text-decoration-color: var(--color-accent); }
+
+body { word-break: keep-all; }
+footer { padding-block: var(--space-xl); border-top: var(--rule-bar) solid var(--color-ink); display: flex; flex-wrap: wrap; gap: var(--space-lg); justify-content: space-between; color: var(--color-muted); font-size: var(--text-sm); }
+
+@media (max-width: 48rem) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .card { max-width: 22rem; }
+  .promises th, .promises td { display: block; width: auto; padding-right: 0; }
+  .promises th { border-bottom: 0; padding-bottom: 0; }
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chunjang, an otter that asks you to take a break</title>
+<meta name="description" content="A free Mac menu bar app for people who spend hours with AI coding tools. Every hour, a small otter walks in and suggests a 30-second break.">
+<link rel="alternate" hreflang="ko" href="https://felixae-kim.github.io/chunjang-releases/">
+<link rel="alternate" hreflang="en" href="https://felixae-kim.github.io/chunjang-releases/en.html">
+<link rel="stylesheet" href="./page.css">
+</head>
+<body>
+<div class="container">
+  <header class="nav">
+    <a class="wordmark" href="./en.html">Chunjang</a>
+    <span class="nav-end"><a href="./" lang="ko" hreflang="ko">한국어</a>
+    <a class="btn small" href="https://github.com/felixae-kim/chunjang-releases/releases/latest">Get it for Mac</a></span>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Work for an hour, and an otter walks in</h1>
+        <p class="lead">Chunjang is a break reminder for Mac users who keep AI coding tools running for hours. Instead of a notification, a small otter walks into the corner of your screen. It never steals the keyboard when it appears, so you can keep typing.</p>
+        <a class="btn" href="https://github.com/felixae-kim/chunjang-releases/releases/latest">Get it for Mac</a>
+        <p class="note">Free. macOS 14.2 or later, Apple silicon and Intel.</p>
+      </div>
+      <figure class="card">
+        <img src="./scene-en.jpg" width="1350" height="900" alt="Chunjang the otter at the bottom left of a terminal window, with a speech bubble: You've been at it for 1 hour. Click for a 30-second break.">
+        <figcaption>Chunjang shows up at the bottom left when you pause after a long stretch. This picture is a composite: the app's own drawing placed over a terminal at actual size.</figcaption>
+      </figure>
+    </div>
+
+    <section aria-labelledby="what">
+      <h2 id="what">What it does</h2>
+      <ol class="steps">
+        <li><div><strong>Short breaks</strong><p>Once you have worked for the time you set and you pause for 3 seconds, Chunjang walks in. Click it and rest together for 30 seconds: close your eyes, take three breaths, or loosen your neck and shoulders. The screen dims while you rest, and any key takes you back.</p></div></li>
+        <li><div><strong>Time away</strong><p>If you keep working until the second reminder, it suggests leaving the desk for a glass of water or a short walk.</p></div></li>
+        <li><div><strong>Wrapping up the day</strong><p>After your wrap-up time (midnight by default, anywhere from 10 PM to 3 AM), you write one line about the first thing to do tomorrow. Chunjang shows you that line the next morning.</p></div></li>
+      </ol>
+      <p class="aside">Minutes spent waiting for an AI to answer count as work too. After 10 minutes with no keyboard or mouse input, Chunjang counts it as a break and starts over. Chunjang waits while your microphone or camera is on, or while an app is full screen. To quiet it until 6 AM, click "I'm good for today" on the bubble. For a shorter pause, choose "Pause for 1 Hour" in the menu.</p>
+    </section>
+
+    <section aria-labelledby="install">
+      <h2 id="install">Install</h2>
+      <ol class="steps">
+        <li><div><strong>Download</strong><p>Click "Get it for Mac" above and download the .dmg file whose name starts with <code>Chunjang</code>.</p></div></li>
+        <li><div><strong>Move</strong><p>Open the file and drag Chunjang into your Applications folder.</p></div></li>
+        <li><div><strong>Open</strong><p>The first time, macOS asks once whether to open an app from the internet. Chunjang is notarized by Apple.</p></div></li>
+        <li><div><strong>Pick your pace</strong><p>Click the otter face in the menu bar and choose how long to work before a reminder. If you can't see the face, open Chunjang again from Applications, and the menu appears at the top right. Chunjang opens at login by default, and you can turn that off in Settings.</p></div></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="promise">
+      <h2 id="promise">Privacy</h2>
+      <table class="promises">
+        <tr><th scope="row">Permissions</th><td>It never asks for screen recording, accessibility or microphone access. It checks only whether the mic or camera is in use, never what they pick up.</td></tr>
+        <tr><th scope="row">Typing</th><td>It does not read what you type. It only sees how many seconds have passed since the last key.</td></tr>
+        <tr><th scope="row">Apps and windows</th><td>It does not store or send which apps you use or any window titles.</td></tr>
+        <tr><th scope="row">Internet</th><td>The only connection it makes by itself is a check for a new version once a day. GitHub then receives ordinary connection details such as your IP address and the app version. This check never sends your records or your line for tomorrow.</td></tr>
+        <tr><th scope="row">Records</th><td>Break records hold only times, durations, counts and fixed labels such as "rest" or "done". The one line you write for tomorrow is the only text of yours that is kept. It is replaced at your next wrap-up, or deleted once you have used your Mac with Chunjang running on more than three later days. The records and this line stay on your Mac. The only exception is the 2 counts sent when you open the survey.</td></tr>
+        <tr><th scope="row">Survey</th><td>After a week, Chunjang suggests a 1-minute survey. Pressing Open Survey opens a Google form in your browser with 2 break counts in its link. The developer gets your answers only if you press Submit.</td></tr>
+        <tr><th scope="row">This page</th><td>We didn't add any analytics to this page.</td></tr>
+      </table>
+    </section>
+
+    <section aria-labelledby="name">
+      <h2 id="name">The name</h2>
+      <p class="aside">Chunjang (say "choon-jahng") is the dark bean paste in jjajangmyeon, a Korean noodle dish.</p>
+    </section>
+
+    <section aria-labelledby="remove">
+      <h2 id="remove">Removing it</h2>
+      <ol class="steps">
+        <li><div><strong>Turn off opening at login</strong><p>In the menu, open Settings and click Open at Login to uncheck it.</p></div></li>
+        <li><div><strong>Delete the app</strong><p>Choose Quit Chunjang in the menu, then move Chunjang from Applications to the Trash.</p></div></li>
+        <li><div><strong>Delete the records</strong><p>Paste <code>rm -rf ~/.ai-burnout-reset/mac; defaults delete app.takerestplz.mac</code> into Terminal. This removes all records and settings.</p></div></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <span>Chunjang is only available from this page and from <a href="https://github.com/felixae-kim/chunjang-releases/releases">GitHub Releases</a>.</span>
+    <span>Made by Felix Product</span>
+  </footer>
+</div>
+</body>
+</html>
